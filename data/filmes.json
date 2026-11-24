@@ -1,1 +1,186 @@
-[]
+[
+  {
+    "id": "filme_capitao_america_primeiro_vingador",
+    "titulo": "Capitão América: O Primeiro Vingador",
+    "ano_lancamento": 2011,
+    "fase": 1,
+    "ordem_lancamento": 5,
+    "ordem_cronologica": 1
+  },
+  {
+    "id": "filme_capita_marvel",
+    "titulo": "Capitã Marvel",
+    "ano_lancamento": 2019,
+    "fase": 3,
+    "ordem_lancamento": 21,
+    "ordem_cronologica": 2
+  },
+  {
+    "id": "filme_homem_de_ferro",
+    "titulo": "Homem de Ferro",
+    "ano_lancamento": 2008,
+    "fase": 1,
+    "ordem_lancamento": 1,
+    "ordem_cronologica": 3
+  },
+  {
+    "id": "filme_homem_de_ferro_2",
+    "titulo": "Homem de Ferro 2",
+    "ano_lancamento": 2010,
+    "fase": 1,
+    "ordem_lancamento": 3,
+    "ordem_cronologica": 4
+  },
+  {
+    "id": "filme_incrivel_hulk",
+    "titulo": "O Incrível Hulk",
+    "ano_lancamento": 2008,
+    "fase": 1,
+    "ordem_lancamento": 2,
+    "ordem_cronologica": 5
+  },
+  {
+    "id": "filme_thor",
+    "titulo": "Thor",
+    "ano_lancamento": 2011,
+    "fase": 1,
+    "ordem_lancamento": 4,
+    "ordem_cronologica": 6
+  },
+  {
+    "id": "filme_os_vingadores",
+    "titulo": "Os Vingadores",
+    "ano_lancamento": 2012,
+    "fase": 1,
+    "ordem_lancamento": 6,
+    "ordem_cronologica": 7
+  },
+  {
+    "id": "filme_thor_mundo_sombrio",
+    "titulo": "Thor: O Mundo Sombrio",
+    "ano_lancamento": 2013,
+    "fase": 2,
+    "ordem_lancamento": 8,
+    "ordem_cronologica": 8
+  },
+  {
+    "id": "filme_homem_de_ferro_3",
+    "titulo": "Homem de Ferro 3",
+    "ano_lancamento": 2013,
+    "fase": 2,
+    "ordem_lancamento": 7,
+    "ordem_cronologica": 9
+  },
+  {
+    "id": "filme_capitao_america_soldado_invernal",
+    "titulo": "Capitão América: Soldado Invernal",
+    "ano_lancamento": 2014,
+    "fase": 2,
+    "ordem_lancamento": 9,
+    "ordem_cronologica": 10
+  },
+  {
+    "id": "filme_guardioes_galaxia",
+    "titulo": "Guardiões da Galáxia",
+    "ano_lancamento": 2014,
+    "fase": 2,
+    "ordem_lancamento": 10,
+    "ordem_cronologica": 11
+  },
+  {
+    "id": "filme_guardioes_galaxia_vol_2",
+    "titulo": "Guardiões da Galáxia: Volume 2",
+    "ano_lancamento": 2017,
+    "fase": 3,
+    "ordem_lancamento": 15,
+    "ordem_cronologica": 12
+  },
+  {
+    "id": "filme_vingadores_era_ultron",
+    "titulo": "Vingadores: Era de Ultron",
+    "ano_lancamento": 2015,
+    "fase": 2,
+    "ordem_lancamento": 11,
+    "ordem_cronologica": 13
+  },
+  {
+    "id": "filme_homem_formiga",
+    "titulo": "Homem-Formiga",
+    "ano_lancamento": 2015,
+    "fase": 2,
+    "ordem_lancamento": 12,
+    "ordem_cronologica": 14
+  },
+  {
+    "id": "filme_capitao_america_guerra_civil",
+    "titulo": "Capitão América: Guerra Civil",
+    "ano_lancamento": 2016,
+    "fase": 3,
+    "ordem_lancamento": 13,
+    "ordem_cronologica": 15
+  },
+  {
+    "id": "filme_pantera_negra",
+    "titulo": "Pantera Negra",
+    "ano_lancamento": 2018,
+    "fase": 3,
+    "ordem_lancamento": 18,
+    "ordem_cronologica": 16
+  },
+  {
+    "id": "filme_homem_aranha_de_volta_ao_lar",
+    "titulo": "Homem-Aranha: De Volta ao Lar",
+    "ano_lancamento": 2017,
+    "fase": 3,
+    "ordem_lancamento": 16,
+    "ordem_cronologica": 17
+  },
+  {
+    "id": "filme_doutor_estranho",
+    "titulo": "Doutor Estranho",
+    "ano_lancamento": 2016,
+    "fase": 3,
+    "ordem_lancamento": 14,
+    "ordem_cronologica": 18
+  },
+  {
+    "id": "filme_thor_ragnarok",
+    "titulo": "Thor: Ragnarok",
+    "ano_lancamento": 2017,
+    "fase": 3,
+    "ordem_lancamento": 17,
+    "ordem_cronologica": 19
+  },
+  {
+    "id": "filme_homem_formiga_e_a_vespa",
+    "titulo": "Homem-Formiga e a Vespa",
+    "ano_lancamento": 2018,
+    "fase": 3,
+    "ordem_lancamento": 20,
+    "ordem_cronologica": 20
+  },
+  {
+    "id": "filme_vingadores_guerra_infinita",
+    "titulo": "Vingadores: Guerra Infinita",
+    "ano_lancamento": 2018,
+    "fase": 3,
+    "ordem_lancamento": 19,
+    "ordem_cronologica": 21
+  },
+  {
+    "id": "filme_vingadores_ultimato",
+    "titulo": "Vingadores: Ultimato",
+    "ano_lancamento": 2019,
+    "fase": 3,
+    "ordem_lancamento": 22,
+    "ordem_cronologica": 22
+  },
+  {
+    "id": "filme_homem_aranha_longe_de_casa",
+    "titulo": "Homem-Aranha: Longe de Casa",
+    "ano_lancamento": 2019,
+    "fase": 3,
+    "ordem_lancamento": 23,
+    "ordem_cronologica": 23
+  }
+]

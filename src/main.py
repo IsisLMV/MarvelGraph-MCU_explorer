@@ -6,6 +6,7 @@ from pathlib import Path
 
 import networkx as nx
 from grafo import criar_grafo_filmes
+from visualizacao import visualizar_filmes
 
 
 def carregar_filmes():
@@ -50,6 +51,37 @@ def listar_filmes(filmes):
         )
 
 
+def menu_visualizacao(grafo):
+    """Permite escolher qual parte da linha do tempo sera exibida."""
+    while True:
+        print("\n--- VISUALIZACAO DO MARVELGRAPH ---")
+        print("1 - Visualizar os primeiros 7 filmes")
+        print("2 - Visualizar os 23 filmes")
+        print("3 - Destacar o caminho de Homem de Ferro ate Os Vingadores")
+        print("0 - Encerrar")
+
+        try:
+            opcao = input("Escolha uma opcao: ").strip()
+        except EOFError:
+            break
+
+        if opcao == "0":
+            break
+        elif opcao == "1":
+            visualizar_filmes(grafo, quantidade=7)
+        elif opcao == "2":
+            visualizar_filmes(grafo)
+        elif opcao == "3":
+            caminho = nx.shortest_path(
+                grafo,
+                source="filme_homem_de_ferro",
+                target="filme_os_vingadores",
+            )
+            visualizar_filmes(grafo, quantidade=7, caminho_destaque=caminho)
+        else:
+            print("Opcao invalida. Digite 0, 1, 2 ou 3.")
+
+
 def main():
     filmes = carregar_filmes()
     validar_filmes(filmes)
@@ -81,6 +113,8 @@ def main():
         print(" -", grafo.nodes[id_no_caminho]["titulo"])
     print(f"Distância: {len(caminho) - 1} arestas")
     
+    # Depois da analise no terminal, abrimos o menu visual.
+    menu_visualizacao(grafo)
 
 if __name__ == "__main__":
     main()

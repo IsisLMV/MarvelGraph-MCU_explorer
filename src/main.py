@@ -4,6 +4,9 @@
 import json
 from pathlib import Path
 
+import networkx as nx
+from grafo import criar_grafo_filmes
+
 
 def carregar_filmes():
     """Abre o arquivo JSON e devolve uma lista de dicionários."""
@@ -53,6 +56,31 @@ def main():
     print(f"Base carregada: {len(filmes)} filmes.")
     listar_filmes(filmes)
 
+    # Transformamos os registros em nós e relacionamentos.
+    grafo = criar_grafo_filmes(filmes)
+    print("\n--- PRIMEIRO GRAFO DO MARVELGRAPH ---")
+    print(f"Vértices: {grafo.number_of_nodes()}")
+    print(f"Arestas: {grafo.number_of_edges()}")
+    print(f"É dirigido? {grafo.is_directed()}")
+
+    # Testando o grafo a partir de um nó.
+    
+    # Consultando uma propriedade de um nó.
+    id_filme = "filme_homem_de_ferro"
+    print(f"\nFilme consultado: {grafo.nodes[id_filme]['titulo']}")
+    print(f"Grau de entrada: {grafo.in_degree(id_filme)}")
+    print(f"Grau de saída: {grafo.out_degree(id_filme)}")
+
+    # Encontrando um caminho seguindo as relações cronológicas.
+    inicio = "filme_homem_de_ferro"
+    destino = "filme_os_vingadores"
+    caminho = nx.shortest_path(grafo, source=inicio, target=destino)
+
+    print("\nCaminho cronológico de Homem de Ferro até Os Vingadores:")
+    for id_no_caminho in caminho:
+        print(" -", grafo.nodes[id_no_caminho]["titulo"])
+    print(f"Distância: {len(caminho) - 1} arestas")
+    
 
 if __name__ == "__main__":
     main()

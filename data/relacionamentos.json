@@ -1,1 +1,998 @@
-[]
+[
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_de_ferro",
+    "fonte": "https://www.marvel.com/articles/movies/iron-man-kevin-feige-jon-favreau-15-anniversary-interview"
+  },
+  {
+    "origem": "personagem_steve_rogers",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_shuri",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_bucky_barnes",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_tchalla",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_tchalla",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "fonte": "https://www.marvel.com/articles/movies/chadwick-boseman-special-tribute-for-a-king"
+  },
+  {
+    "origem": "personagem_tchalla",
+    "relacao": "aparece_em",
+    "destino": "filme_pantera_negra",
+    "fonte": "https://www.marvel.com/articles/movies/chadwick-boseman-special-tribute-for-a-king"
+  },
+  {
+    "origem": "personagem_tchalla",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "fonte": "https://www.marvel.com/articles/movies/chadwick-boseman-special-tribute-for-a-king"
+  },
+  {
+    "origem": "personagem_james_rhodes",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_nebulosa",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_stephen_strange",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_drax",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_okoye",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_wanda_maximoff",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_groot",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_rocket",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_thor",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_visao",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_mantis",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_gamora",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_bruce_banner",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_peter_quill",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_peter_parker",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_sam_wilson",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://www.marvel.com/articles/movies/empire-magazine-reveals-six-different-avengers-infinity-war-covers"
+  },
+  {
+    "origem": "personagem_thanos",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "fonte": "https://movies.disney.com/avengers-infinity-war"
+  },
+  {
+    "origem": "personagem_scott_lang",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_formiga",
+    "fonte": "https://movies.disney.com/ant-man"
+  },
+  {
+    "origem": "personagem_scott_lang",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_formiga_e_a_vespa",
+    "fonte": "https://movies.disney.com/ant-man-and-the-wasp"
+  },
+  {
+    "origem": "personagem_scott_lang",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "fonte": "https://movies.disney.com/avengers-endgame/"
+  },
+  {
+    "origem": "personagem_carol_danvers",
+    "relacao": "aparece_em",
+    "destino": "filme_capita_marvel",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_carol_danvers",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_clint_barton",
+    "relacao": "aparece_em",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_clint_barton",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_era_ultron",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_clint_barton",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_loki",
+    "relacao": "aparece_em",
+    "destino": "filme_thor",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_loki",
+    "relacao": "aparece_em",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_loki",
+    "relacao": "aparece_em",
+    "destino": "filme_thor_mundo_sombrio",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_loki",
+    "relacao": "aparece_em",
+    "destino": "filme_thor_ragnarok",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_loki",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_guerra_infinita",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nick_fury",
+    "relacao": "aparece_em",
+    "destino": "filme_capita_marvel",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nick_fury",
+    "relacao": "aparece_em",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nick_fury",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_soldado_invernal",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nick_fury",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_aranha_longe_de_casa",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_hope_van_dyne",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_formiga",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_hope_van_dyne",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_formiga_e_a_vespa",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_hope_van_dyne",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_erik_killmonger",
+    "relacao": "aparece_em",
+    "destino": "filme_pantera_negra",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_steve_rogers",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_primeiro_vingador",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_steve_rogers",
+    "relacao": "aparece_em",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_steve_rogers",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_soldado_invernal",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_steve_rogers",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_era_ultron",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_steve_rogers",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_steve_rogers",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_de_ferro_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_de_ferro_3",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_era_ultron",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_aranha_de_volta_ao_lar",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_de_ferro_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "aparece_em",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_soldado_invernal",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_era_ultron",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thor",
+    "relacao": "aparece_em",
+    "destino": "filme_thor",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thor",
+    "relacao": "aparece_em",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thor",
+    "relacao": "aparece_em",
+    "destino": "filme_thor_mundo_sombrio",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thor",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_era_ultron",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thor",
+    "relacao": "aparece_em",
+    "destino": "filme_thor_ragnarok",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thor",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bruce_banner",
+    "relacao": "aparece_em",
+    "destino": "filme_incrivel_hulk",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bruce_banner",
+    "relacao": "aparece_em",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bruce_banner",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_era_ultron",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bruce_banner",
+    "relacao": "aparece_em",
+    "destino": "filme_thor_ragnarok",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bruce_banner",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_peter_parker",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_peter_parker",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_aranha_de_volta_ao_lar",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_peter_parker",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_aranha_longe_de_casa",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_peter_parker",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_rocket",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_rocket",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia_vol_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_rocket",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_groot",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_groot",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia_vol_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_gamora",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_gamora",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia_vol_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_peter_quill",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_peter_quill",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia_vol_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_drax",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_drax",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia_vol_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_mantis",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia_vol_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_stephen_strange",
+    "relacao": "aparece_em",
+    "destino": "filme_doutor_estranho",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_stephen_strange",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_shuri",
+    "relacao": "aparece_em",
+    "destino": "filme_pantera_negra",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_okoye",
+    "relacao": "aparece_em",
+    "destino": "filme_pantera_negra",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_wanda_maximoff",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_era_ultron",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_wanda_maximoff",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_visao",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_era_ultron",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_visao",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_scott_lang",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bucky_barnes",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_primeiro_vingador",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bucky_barnes",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_soldado_invernal",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bucky_barnes",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_sam_wilson",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_soldado_invernal",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_sam_wilson",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_james_rhodes",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_de_ferro_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_james_rhodes",
+    "relacao": "aparece_em",
+    "destino": "filme_homem_de_ferro_3",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_james_rhodes",
+    "relacao": "aparece_em",
+    "destino": "filme_capitao_america_guerra_civil",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thanos",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nebulosa",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nebulosa",
+    "relacao": "aparece_em",
+    "destino": "filme_guardioes_galaxia_vol_2",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nebulosa",
+    "relacao": "aparece_em",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_tony_stark",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_steve_rogers",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thor",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_bruce_banner",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_clint_barton",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_james_rhodes",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_wanda_maximoff",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_visao",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_sam_wilson",
+    "relacao": "integra",
+    "destino": "equipe_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_peter_quill",
+    "relacao": "integra",
+    "destino": "equipe_guardioes",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_gamora",
+    "relacao": "integra",
+    "destino": "equipe_guardioes",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_drax",
+    "relacao": "integra",
+    "destino": "equipe_guardioes",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_rocket",
+    "relacao": "integra",
+    "destino": "equipe_guardioes",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_groot",
+    "relacao": "integra",
+    "destino": "equipe_guardioes",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_mantis",
+    "relacao": "integra",
+    "destino": "equipe_guardioes",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nebulosa",
+    "relacao": "integra",
+    "destino": "equipe_guardioes",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_nick_fury",
+    "relacao": "integra",
+    "destino": "equipe_shield",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_natasha_romanoff",
+    "relacao": "integra",
+    "destino": "equipe_shield",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_clint_barton",
+    "relacao": "integra",
+    "destino": "equipe_shield",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_okoye",
+    "relacao": "integra",
+    "destino": "equipe_dora_milaje",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_stephen_strange",
+    "relacao": "integra",
+    "destino": "equipe_mestres_misticos",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_capitao_america_primeiro_vingador",
+    "relacao": "envolve_joia",
+    "destino": "joia_espaco",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_capita_marvel",
+    "relacao": "envolve_joia",
+    "destino": "joia_espaco",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_os_vingadores",
+    "relacao": "envolve_joia",
+    "destino": "joia_espaco",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_os_vingadores",
+    "relacao": "envolve_joia",
+    "destino": "joia_mente",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_thor_mundo_sombrio",
+    "relacao": "envolve_joia",
+    "destino": "joia_realidade",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_guardioes_galaxia",
+    "relacao": "envolve_joia",
+    "destino": "joia_poder",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_era_ultron",
+    "relacao": "envolve_joia",
+    "destino": "joia_mente",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_doutor_estranho",
+    "relacao": "envolve_joia",
+    "destino": "joia_tempo",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_thor_ragnarok",
+    "relacao": "envolve_joia",
+    "destino": "joia_espaco",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_guerra_infinita",
+    "relacao": "envolve_joia",
+    "destino": "joia_espaco",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_guerra_infinita",
+    "relacao": "envolve_joia",
+    "destino": "joia_mente",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_guerra_infinita",
+    "relacao": "envolve_joia",
+    "destino": "joia_realidade",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_guerra_infinita",
+    "relacao": "envolve_joia",
+    "destino": "joia_poder",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_guerra_infinita",
+    "relacao": "envolve_joia",
+    "destino": "joia_tempo",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_guerra_infinita",
+    "relacao": "envolve_joia",
+    "destino": "joia_alma",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_ultimato",
+    "relacao": "envolve_joia",
+    "destino": "joia_espaco",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_ultimato",
+    "relacao": "envolve_joia",
+    "destino": "joia_mente",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_ultimato",
+    "relacao": "envolve_joia",
+    "destino": "joia_realidade",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_ultimato",
+    "relacao": "envolve_joia",
+    "destino": "joia_poder",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_ultimato",
+    "relacao": "envolve_joia",
+    "destino": "joia_tempo",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "filme_vingadores_ultimato",
+    "relacao": "envolve_joia",
+    "destino": "joia_alma",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_loki",
+    "relacao": "antagoniza",
+    "destino": "filme_thor",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_loki",
+    "relacao": "antagoniza",
+    "destino": "filme_os_vingadores",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_erik_killmonger",
+    "relacao": "antagoniza",
+    "destino": "filme_pantera_negra",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thanos",
+    "relacao": "antagoniza",
+    "destino": "filme_vingadores_guerra_infinita",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thanos",
+    "relacao": "antagoniza",
+    "destino": "filme_vingadores_ultimato",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_loki",
+    "relacao": "enfrenta",
+    "destino": "personagem_thor",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_erik_killmonger",
+    "relacao": "enfrenta",
+    "destino": "personagem_tchalla",
+    "origem_dado": "ampliacao_manual"
+  },
+  {
+    "origem": "personagem_thanos",
+    "relacao": "enfrenta",
+    "destino": "personagem_tony_stark",
+    "origem_dado": "ampliacao_manual"
+  }
+]

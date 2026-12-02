@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "equipe_vingadores",
+    "nome": "Vingadores",
+    "tipo_organizacao": "equipe de heróis"
+  },
+  {
+    "id": "equipe_guardioes",
+    "nome": "Guardiões da Galáxia",
+    "tipo_organizacao": "equipe de heróis"
+  },
+  {
+    "id": "equipe_shield",
+    "nome": "S.H.I.E.L.D.",
+    "tipo_organizacao": "organização de inteligência"
+  },
+  {
+    "id": "equipe_dora_milaje",
+    "nome": "Dora Milaje",
+    "tipo_organizacao": "guarda de Wakanda"
+  },
+  {
+    "id": "equipe_mestres_misticos",
+    "nome": "Mestres das Artes Místicas",
+    "tipo_organizacao": "ordem de praticantes de artes místicas"
+  }
+]

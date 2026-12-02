@@ -1,1 +1,246 @@
-[]
+[
+  {
+    "id": "personagem_tony_stark",
+    "nome": "Tony Stark",
+    "codinome": "Homem de Ferro",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_steve_rogers",
+    "nome": "Steve Rogers",
+    "codinome": "Capitão América",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_natasha_romanoff",
+    "nome": "Natasha Romanoff",
+    "codinome": "Viúva Negra",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_shuri",
+    "nome": "Shuri",
+    "codinome": null,
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_bucky_barnes",
+    "nome": "Bucky Barnes",
+    "codinome": "Soldado Invernal",
+    "papeis": [
+      "antagonista",
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_tchalla",
+    "nome": "T'Challa",
+    "codinome": "Pantera Negra",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_james_rhodes",
+    "nome": "James Rhodes",
+    "codinome": "Máquina de Combate",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_nebulosa",
+    "nome": "Nebulosa",
+    "codinome": null,
+    "papeis": [
+      "antagonista",
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_stephen_strange",
+    "nome": "Stephen Strange",
+    "codinome": "Doutor Estranho",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_drax",
+    "nome": "Drax",
+    "codinome": "O Destruidor",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_okoye",
+    "nome": "Okoye",
+    "codinome": null,
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_wanda_maximoff",
+    "nome": "Wanda Maximoff",
+    "codinome": "Feiticeira Escarlate",
+    "papeis": [
+      "antagonista",
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_groot",
+    "nome": "Groot",
+    "codinome": null,
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_rocket",
+    "nome": "Rocket",
+    "codinome": null,
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_thor",
+    "nome": "Thor",
+    "codinome": null,
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_visao",
+    "nome": "Visão",
+    "codinome": null,
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_mantis",
+    "nome": "Mantis",
+    "codinome": null,
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_gamora",
+    "nome": "Gamora",
+    "codinome": null,
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_bruce_banner",
+    "nome": "Bruce Banner",
+    "codinome": "Hulk",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_peter_quill",
+    "nome": "Peter Quill",
+    "codinome": "Senhor das Estrelas",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_peter_parker",
+    "nome": "Peter Parker",
+    "codinome": "Homem-Aranha",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_sam_wilson",
+    "nome": "Sam Wilson",
+    "codinome": "Falcão",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_thanos",
+    "nome": "Thanos",
+    "codinome": "Titã Louco",
+    "papeis": [
+      "vilao"
+    ]
+  },
+  {
+    "id": "personagem_scott_lang",
+    "nome": "Scott Lang",
+    "codinome": "Homem-Formiga",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_carol_danvers",
+    "nome": "Carol Danvers",
+    "codinome": "Capitã Marvel",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_clint_barton",
+    "nome": "Clint Barton",
+    "codinome": "Gavião Arqueiro",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_loki",
+    "nome": "Loki",
+    "codinome": "Deus da Trapaça",
+    "papeis": [
+      "antagonista",
+      "aliado"
+    ]
+  },
+  {
+    "id": "personagem_nick_fury",
+    "nome": "Nick Fury",
+    "codinome": null,
+    "papeis": [
+      "aliado"
+    ]
+  },
+  {
+    "id": "personagem_hope_van_dyne",
+    "nome": "Hope van Dyne",
+    "codinome": "Vespa",
+    "papeis": [
+      "heroi"
+    ]
+  },
+  {
+    "id": "personagem_erik_killmonger",
+    "nome": "Erik Killmonger",
+    "codinome": "Killmonger",
+    "papeis": [
+      "antagonista"
+    ]
+  }
+]

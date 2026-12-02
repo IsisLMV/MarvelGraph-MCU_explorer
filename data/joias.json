@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "joia_espaco",
+    "nome": "Joia do Espaço",
+    "aspecto": "espaço",
+    "cor": "azul"
+  },
+  {
+    "id": "joia_mente",
+    "nome": "Joia da Mente",
+    "aspecto": "mente",
+    "cor": "amarela"
+  },
+  {
+    "id": "joia_realidade",
+    "nome": "Joia da Realidade",
+    "aspecto": "realidade",
+    "cor": "vermelha"
+  },
+  {
+    "id": "joia_poder",
+    "nome": "Joia do Poder",
+    "aspecto": "poder",
+    "cor": "roxa"
+  },
+  {
+    "id": "joia_tempo",
+    "nome": "Joia do Tempo",
+    "aspecto": "tempo",
+    "cor": "verde"
+  },
+  {
+    "id": "joia_alma",
+    "nome": "Joia da Alma",
+    "aspecto": "alma",
+    "cor": "laranja"
+  }
+]

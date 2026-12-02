@@ -1,7 +1,7 @@
 """Visualizacoes da sequencia cronologica de filmes do MarvelGraph.
 
-Nesta etapa, sao desenhadas apenas as relacoes 'antecede_cronologicamente'.
-As ligacoes entre personagens e filmes serao acrescentadas mais tarde.
+Nesta etapa, são desenhadas apenas as relações 'antecede_cronologicamente'.
+As ligações entre personagens e filmes serão acrescentadas mais tarde.
 """
 
 import math
@@ -33,6 +33,7 @@ def visualizar_filmes(grafo, quantidade=None, caminho_destaque=None, salvar_em=N
     filmes = [
         id_no for id_no, dados in grafo.nodes(data=True)
         if dados.get("tipo") == "filme"
+        and "ordem_cronologica" in dados and "titulo" in dados
     ]
 
     # Organizamos os IDs usando a propriedade dos respectivos nós.
@@ -54,9 +55,9 @@ def visualizar_filmes(grafo, quantidade=None, caminho_destaque=None, salvar_em=N
     if not set(caminho_destaque).issubset(conjunto_selecionados):
         raise ValueError("O caminho destacado possui filmes fora da visualização.")
 
-    # Quatro colunas funcionam bem para ate 8 filmes. Para os 23 filmes,
+    # Quatro colunas funcionam bem para até 8 filmes. Para os 23 filmes,
     # seis colunas reduzem o numero de linhas (de 6 para 4) e deixam
-    # espaco para o titulo e para as setas na janela do computador.
+    # espaco para o título e para as setas na janela do computador.
     if quantidade <= 8:
         colunas = min(4, quantidade)
         tamanho_figura = (13.5, 7.0)
@@ -76,7 +77,7 @@ def visualizar_filmes(grafo, quantidade=None, caminho_destaque=None, salvar_em=N
         tamanho_fonte = 8.4
         largura_rotulo = 13
 
-    # Distribuicao dos nos: cada linha inverte a direcao (zigue-zague).
+    # Distribuicao dos nós: cada linha inverte a direcao (zigue-zague).
     # Passo horizontal e vertical = 4.0 unidades de coordenada.
     passo_x = 4.0
     passo_y = 4.0
@@ -107,7 +108,7 @@ def visualizar_filmes(grafo, quantidade=None, caminho_destaque=None, salvar_em=N
     figura = plt.figure(figsize=tamanho_figura)
 
     # Reservamos faixas FIXAS da figura para titulo (acima) e legenda (abaixo).
-    # Diferente de ax.set_title(), fig.suptitle() nao depende do espaco do eixo.
+    # Diferente de ax.set_title(), fig.suptitle() não depende do espaço do eixo.
     figura.suptitle(
         "MarvelGraph — Linha do tempo da Saga do Infinito",
         fontsize=17, fontweight="semibold", y=0.965
@@ -116,8 +117,8 @@ def visualizar_filmes(grafo, quantidade=None, caminho_destaque=None, salvar_em=N
     eixo.set_aspect("equal", adjustable="box")
     eixo.axis("off")
 
-    # Limites explicitos: mantem margem para circulos e pontas de setas.
-    # Nao usamos tight_layout(), que pode comprimir a area do desenho.
+    # Limites explícitos: mantém margem para círculos e pontas de setas.
+    # Nao usamos tight_layout(), que pode comprimir a área do desenho.
     margem_x = 2.0
     margem_y = 1.8
     eixo.set_xlim(-margem_x, (colunas - 1) * passo_x + margem_x)
@@ -181,6 +182,69 @@ def visualizar_filmes(grafo, quantidade=None, caminho_destaque=None, salvar_em=N
     if salvar_em is not None:
         figura.savefig(salvar_em, dpi=150)
 
+    if mostrar:
+        plt.show()
+    plt.close(figura)
+
+
+def visualizar_vizinhanca(grafo, identificador, salvar_em=None, mostrar=True):
+    """Desenha a vizinhança DIRETA de um nó em formato radial.
+
+    Vizinhos são selecionados sem considerar a direção, mas as setas do
+    grafo original são mantidas. Se houver muitos, exibimos só os primeiros
+    para não produzir uma figura ilegível; o grafo completo NÃO é alterado.
+    """
+    if identificador not in grafo:
+        raise ValueError(f"Entidade inexistente: {identificador}")
+
+    vizinhos = set(grafo.predecessors(identificador)) | set(grafo.successors(identificador))
+    vizinhos_ordenados = sorted(vizinhos, key=lambda n:
+                              grafo.nodes[n].get("nome", grafo.nodes[n].get("titulo", n)).casefold())
+    limite = 14
+    visiveis = vizinhos_ordenados[:limite]
+    conjunto = {identificador, *visiveis}
+
+    # Posição central (0,0) e distribuição dos vizinhos na circunferência.
+    pos = {identificador: (0.0, 0.0)}
+    for i, n in enumerate(visiveis):
+        angulo = 2 * math.pi * i / max(1, len(visiveis))
+        pos[n] = (4.5 * math.cos(angulo), 4.5 * math.sin(angulo))
+
+    parte = grafo.subgraph(conjunto).copy()
+    arestas = [(u, v, k) for u, v, k in parte.edges(keys=True)
+               if u == identificador or v == identificador]
+    tipos = {"filme": "#BFDBFE", "personagem": "#FDE68A",
+             "equipe": "#C4B5FD", "joia": "#86EFAC"}
+    cores = [tipos.get(parte.nodes[n].get("tipo"), "#E5E7EB") for n in parte.nodes]
+    tamanhos = [3600 if n == identificador else 2600 for n in parte.nodes]
+    rotulos = {n: textwrap.fill(parte.nodes[n].get("nome") or
+               parte.nodes[n].get("titulo") or n, 13) for n in parte.nodes}
+
+    figura, eixo = plt.subplots(figsize=(14, 10))
+    eixo.axis("off")
+    figura.suptitle("MarvelGraph — vizinhança de " +
+                   (grafo.nodes[identificador].get("nome") or
+                    grafo.nodes[identificador].get("titulo") or identificador),
+                   fontsize=15, y=.98)
+    nx.draw_networkx_nodes(parte, pos, node_color=cores, node_size=tamanhos,
+                           edgecolors="#64748B", linewidths=1, ax=eixo)
+    nx.draw_networkx_edges(parte, pos, edgelist=arestas,
+                           arrows=True, arrowstyle="-|>", arrowsize=12,
+                           node_size=2600, edge_color="#64748B", width=1.4, ax=eixo)
+    nx.draw_networkx_labels(parte, pos, labels=rotulos, font_size=7.5,
+                            font_weight="bold", ax=eixo)
+    eixo.set_xlim(-6.2, 6.2)
+    eixo.set_ylim(-6, 6)
+    eixo.set_aspect("equal")
+    figura.legend(handles=[Patch(facecolor=c, edgecolor="#64748B", label=t.title())
+                           for t,c in tipos.items()],
+                  loc="lower center", ncol=4, frameon=False)
+    if len(vizinhos_ordenados) > len(visiveis):
+        figura.text(.5, .09, f"Mostrando {len(visiveis)} de {len(vizinhos_ordenados)} vizinhos diretos.",
+                    ha="center", fontsize=10)
+    figura.subplots_adjust(top=.92, bottom=.14)
+    if salvar_em:
+        figura.savefig(salvar_em, dpi=140)
     if mostrar:
         plt.show()
     plt.close(figura)

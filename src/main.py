@@ -1,140 +1,164 @@
 """MarvelGraph - MCU Explorer"""
-"""Ponto de entrada do MarvelGraph (primeiro teste da base de filmes)."""
+"""filmes, personagens, equipes e Joias do Infinito"""
 
 import json
 from pathlib import Path
-
 import networkx as nx
-from grafo import criar_grafo_filmes
-from operacoes import menu_operacoes
-from visualizacao import visualizar_filmes
 
+from grafo import criar_grafo_conhecimento, criar_subgrafo_cronologico
+from operacoes import menu_operacoes
+from visualizacao import visualizar_filmes, visualizar_vizinhanca
+from consultas import menu_consultas, buscar_nos, nome_no
+from analises import menu_analises
+
+
+# __file__ é o caminho deste main.py, que está dentro da pasta src.
+# parent.parent sobe duas pastas e encontra a raiz do repositório.
+RAIZ = Path(__file__).resolve().parent.parent
+
+
+def carregar_json(nome):
+    """Lê um JSON da pasta data independentemente do terminal utilizado."""
+    """Abre o arquivo JSON e devolve uma lista de dicionários."""
+    with (RAIZ / "data" / nome).open(encoding="utf-8-sig") as arquivo:
+        return json.load(arquivo)
+    
 
 def carregar_filmes():
-    """Abre o arquivo JSON e devolve uma lista de dicionários."""
-    # __file__ é o caminho deste main.py, que está dentro da pasta src.
-    # parent.parent sobe duas pastas e encontra a raiz do repositório.
-    raiz_projeto = Path(__file__).resolve().parent.parent
-    caminho = raiz_projeto / "data" / "filmes.json"
-
-    with open(caminho, "r", encoding="utf-8") as arquivo:
-        return json.load(arquivo)
+    """Preserva a função de carregamento das etapas anteriores."""
+    return carregar_json("filmes.json")
 
 
 def validar_filmes(filmes):
-    """Confere a quantidade, os identificadores e as ordens cadastradas."""
+    """Confere os 23 filmes e as duas ordenações distintas."""
     ids = [filme["id"] for filme in filmes]
-    ordens_cronologicas = [filme["ordem_cronologica"] for filme in filmes]
-    ordens_lancamento = [filme["ordem_lancamento"] for filme in filmes]
-
-    if len(filmes) != 23:
-        raise ValueError(f"Esperávamos 23 filmes, mas encontramos {len(filmes)}.")
-
-    if len(set(ids)) != len(ids):
-        raise ValueError("Há identificadores de filme repetidos.")
-
-    esperado = list(range(1, 24))
-    if sorted(ordens_cronologicas) != esperado:
-        raise ValueError("A ordem cronológica deve conter cada número de 1 a 23 uma vez.")
-    if sorted(ordens_lancamento) != esperado:
-        raise ValueError("A ordem de lançamento deve conter cada número de 1 a 23 uma vez.")
+    cron = [filme["ordem_cronologica"] for filme in filmes]
+    lanc = [filme["ordem_lancamento"] for filme in filmes]
+    if len(filmes) != 23 or len(set(ids)) != 23:
+        raise ValueError("São necessários 23 filmes com IDs únicos.")
+    if sorted(cron) != list(range(1, 24)) or sorted(lanc) != list(range(1, 24)):
+        raise ValueError("As duas ordens dos filmes devem conter os valores de 1 a 23.")
 
 
-def listar_filmes(filmes):
+def validar_base(filmes, personagens, equipes, joias, relacoes):
+    """Detecta IDs repetidos, dados incompletos e referências inexistentes."""
+    validar_filmes(filmes)
+    registros = filmes + personagens + equipes + joias
+    ids = [r["id"] for r in registros]
+    if len(ids) != len(set(ids)):
+        raise ValueError("Existem IDs repetidos na base de conhecimento.")
+    if len(ids) < 50:
+        raise ValueError("A base possui menos de 50 vértices.")
+    for p in personagens:
+        if not isinstance(p.get("papeis"), list):
+            raise ValueError(f"Papéis de personagem devem ser lista: {p['id']}")
+    conhecidos = set(ids)
+    ja_vistas = set()
+    for r in relacoes:
+        orig, tipo, dest = r["origem"], r["relacao"], r["destino"]
+        if orig not in conhecidos or dest not in conhecidos:
+            raise ValueError(f"Relação tem ID desconhecido: {orig} -> {dest}")
+        if not tipo or (orig, tipo, dest) in ja_vistas:
+            raise ValueError(f"Relação vazia ou duplicada: {orig}, {tipo}, {dest}")
+        ja_vistas.add((orig, tipo, dest))
+    
+
+def listar_filmes_cronologica(filmes):
     """Mostra os filmes ordenados pela posição na história do MCU."""
     ordenados = sorted(filmes, key=lambda filme: filme["ordem_cronologica"])
-    print("\nMARVELGRAPH — FILMES NA ORDEM CRONOLÓGICA\n")
+    print("\nMARVELGRAPH — FILMES NA ORDEM CRONOLÓGICA — SAGA DO INFINITO \n")
 
     for filme in ordenados:
-        print(
-            f'{filme["ordem_cronologica"]:02d}. {filme["titulo"]} '
-            f'({filme["ano_lancamento"]}) — Fase {filme["fase"]}'
-        )
+        print(f'{filme["ordem_cronologica"]:02d}. {filme["titulo"]} ({filme["ano_lancamento"]}) — Fase {filme["fase"]}')
+
+
+def listar_filmes_lancamento(filmes):
+    """Mostra os filmes ordenados pela ordem de lançamento dos filmes."""
+    ordenados = sorted(filmes, key=lambda filme: filme["ordem_lancamento"])
+    print("\nMARVELGRAPH — FILMES NA ORDEM DE LANÇAMENTO — SAGA DO INFINITO \n")
+
+    for filme in ordenados:
+        print(f'{filme["ordem_lancamento"]:02d}. {filme["titulo"]} ({filme["ano_lancamento"]}) — Fase {filme["fase"]}')
+
 
 
 def menu_visualizacao(grafo):
-    """Permite escolher qual parte da linha do tempo sera exibida."""
+    """Permite escolher qual parte da linha do tempo será exibida."""
+    """Caminho cronológico não usa atalhos semânticos."""
+    cronologia = criar_subgrafo_cronologico(grafo)
     while True:
         print("\n--- VISUALIZACAO DO MARVELGRAPH ---")
         print("1 - Visualizar os primeiros 7 filmes")
         print("2 - Visualizar os 23 filmes")
         print("3 - Destacar o caminho de Homem de Ferro até Os Vingadores")
-        print("0 - Encerrar")
-
+        print("4 - Visualizar vizinhos de uma entidade")
+        print("0 - Voltar")
+        escolha = input("Escolha: ").strip()
+        if escolha == "0": return
         try:
-            opcao = input("Escolha uma opção: ").strip()
-        except EOFError:
-            break
-
-        if opcao == "0":
-            break
-        elif opcao == "1":
-            visualizar_filmes(grafo, quantidade=7)
-        elif opcao == "2":
-            visualizar_filmes(grafo)
-        elif opcao == "3":
-            try:
-                caminho = nx.shortest_path(
-                    grafo,
-                    source="filme_homem_de_ferro",
-                    target="filme_os_vingadores",
-                )
+            if escolha == "1":
+                visualizar_filmes(grafo, quantidade=7)
+            elif escolha == "2":
+                visualizar_filmes(grafo)
+            elif escolha == "3":
+                caminho = nx.shortest_path(cronologia, "filme_homem_de_ferro", "filme_os_vingadores")
                 visualizar_filmes(grafo, quantidade=7, caminho_destaque=caminho)
-            except (nx.NetworkXNoPath, nx.NodeNotFound):
-                print("Não existe caminho entre os filmes no grafo atual.")
-        else:
-            print("Opção inválida. Digite 0, 1, 2 ou 3.")
+            elif escolha == "4":
+                termo = input("Nome ou parte do nome: ").strip()
+                encontrados = buscar_nos(grafo, termo) if termo else []
+                if not encontrados:
+                    print("Nenhum resultado.")
+                else:
+                    for n in encontrados[:12]:
+                        print(f"  {nome_no(grafo, n)} -> {n}")
+                    escolhido = input("Digite o ID para visualizar: ").strip()
+                    visualizar_vizinhanca(grafo, escolhido)
+            else:
+                print("Opção inválida.")
+        except (ValueError, nx.NetworkXNoPath, nx.NodeNotFound) as erro:
+            print("Não foi possível visualizar:", erro)
 
-
-def menu_principal(grafo):
+    
+def menu_principal(grafo, filmes):
     """Permite alternar entre consultas visuais e manipulação do grafo."""
     while True:
-        print("\n=== MARVELGRAPH - MENU PRINCIPAL ===")
-        print("1 - Visualizar o grafo de filmes")
-        print("2 - Manipular e consultar vértices e arestas")
-        print("0 - Encerrar")
-        opcao = input("Escolha uma opção: ").strip()
-        if opcao == "0":
-            return
-        elif opcao == "1":
-            menu_visualizacao(grafo)
-        elif opcao == "2":
-            menu_operacoes(grafo)
-        else:
-            print("Opção invalida.")
+        print("\n=== MARVELGRAPH — MCU EXPLORER ===")
+        print("1 - Linha do tempo e visualizações")
+        print("2 - Adicionar/remover/consultar vértices e relações (em memória)")
+        print("3 - Buscar filmes, personagens, equipes e joias")
+        print("4 - Análises matemáticas")
+        print("5 - Listar 23 filmes em ordem cronológica")
+        print("6 - Listar 23 filmes em ordem de lançamento")
+        print("0 - Sair")
+        escolha = input("Escolha: ").strip()
+        if escolha == "0": return
+        elif escolha == "1": menu_visualizacao(grafo)
+        elif escolha == "2": menu_operacoes(grafo)
+        elif escolha == "3": menu_consultas(grafo)
+        elif escolha == "4": menu_analises(grafo)
+        elif escolha == "5": listar_filmes_cronologica(filmes)
+        elif escolha == "6": listar_filmes_lancamento(filmes)
+        else: print("Opção inválida.")
             
 
 def main():
+    # Carregamos e validamos a base dos conhecimentos.
     filmes = carregar_filmes()
-    validar_filmes(filmes)
-    print(f"Base carregada: {len(filmes)} filmes.")
-    listar_filmes(filmes)
+    personagens = carregar_json("personagens.json")
+    equipes = carregar_json("equipes.json")
+    joias = carregar_json("joias.json")
+    relacoes = carregar_json("relacionamentos.json")
+    
+    validar_base(filmes, personagens, equipes, joias, relacoes)
 
     # Transformamos os registros em nós e relacionamentos.
-    grafo = criar_grafo_filmes(filmes)
-    print("\n--- PRIMEIRO GRAFO DO MARVELGRAPH ---")
-    print(f"Vértices: {grafo.number_of_nodes()}")
-    print(f"Arestas: {grafo.number_of_edges()}")
-    print(f"É dirigido? {grafo.is_directed()}")
-
-    # Consultando uma propriedade de um nó.
-    id_filme = "filme_homem_de_ferro"
-    print(f"\nFilme consultado: {grafo.nodes[id_filme]['titulo']}")
-    print(f"Grau de entrada: {grafo.in_degree(id_filme)}")
-    print(f"Grau de saída: {grafo.out_degree(id_filme)}")
-
-    # Encontrando um caminho seguindo as relações cronológicas.
-    inicio = "filme_homem_de_ferro"
-    destino = "filme_os_vingadores"
-    caminho = nx.shortest_path(grafo, source=inicio, target=destino)
-
-    print("\nCaminho cronológico de Homem de Ferro até Os Vingadores:")
-    for id_no_caminho in caminho:
-        print(" -", grafo.nodes[id_no_caminho]["titulo"])
-    print(f"Distância: {len(caminho) - 1} arestas")
+    grafo = criar_grafo_conhecimento(filmes, personagens, equipes, joias, relacoes)
+    print(f"Base validada: {grafo.number_of_nodes()} vértices e {grafo.number_of_edges()} arestas.")
+    print("As aparições são uma amostra; ausência de relação NÃO indica ausência no filme.")
+    print("ATENÇÃO: a base contém informações da Saga do Infinito e pode revelar spoilers.")
 
     # Depois da analise no terminal, abrimos o menu visual.
-    menu_principal(grafo)
+    menu_principal(grafo, filmes)
 
 
 if __name__ == "__main__":

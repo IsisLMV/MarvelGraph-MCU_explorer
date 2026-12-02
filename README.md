@@ -1,6 +1,14 @@
 # MarvelGraph — MCU Explorer
 
-Trabalho final de Algoritmos e Estruturas de Dados: um **grafo de conhecimento** sobre os **23 filmes da Saga do Infinito** do Universo Cinematográfico Marvel (MCU).
+Trabalho final da disciplina de Algoritmos e Estruturas de Dados.
+
+## Objetivo
+
+Desenvolver um **Knowledge Graph** sobre os filmes do Universo Cinematográfico Marvel (MCU), inicialmente para a Saga do Infinito.
+
+## Status
+
+Em desenvolvimento.
 
 ## Executar
 
